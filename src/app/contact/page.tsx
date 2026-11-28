@@ -20,39 +20,6 @@ const briefItems = [
   "Your ideal timeline and deadline",
 ];
 
-function DetailRow({
-  label,
-  value,
-  href,
-  icon,
-}: {
-  label: string;
-  value: string;
-  href?: string;
-  icon: ReactNode;
-}) {
-  const placeholder = isPlaceholder(value);
-
-  return (
-    <div className="contact-detail">
-      <span className="contact-detail-icon">{icon}</span>
-      <div>
-        <p className="contact-detail-label">{label}</p>
-        {placeholder ? (
-          <p className="placeholder-text contact-detail-value">{value}</p>
-        ) : href ? (
-          <a className="contact-detail-link" href={href} target={href.startsWith("http") ? "_blank" : undefined} rel={href.startsWith("http") ? "noreferrer noopener" : undefined}>
-            {value}
-            <ArrowUpRight className="inline-icon" />
-          </a>
-        ) : (
-          <p className="contact-detail-value">{value}</p>
-        )}
-      </div>
-    </div>
-  );
-}
-
 export default function ContactPage() {
   return (
     <>
@@ -82,41 +49,12 @@ export default function ContactPage() {
               more context you give us, the more focused the design process becomes.
             </p>
 
-            <div className="contact-details-card" id="contact-details">
-              <DetailRow
-                label="Email"
-                value={site.email}
-                href={isPlaceholder(site.email) ? undefined : `mailto:${site.email}`}
-                icon={<Mail />}
-              />
-              <DetailRow
-                label="Response time"
-                value={site.responseTime}
-                icon={<Sparkle />}
-              />
-              <DetailRow label="Studio hours" value={site.hours} icon={<Sparkle />} />
-              <DetailRow
-                label="Instagram"
-                value={site.instagram}
-                href={isPlaceholder(site.instagram) ? undefined : site.instagram}
-                icon={<ArrowUpRight />}
-              />
-            </div>
-
-            {!isPlaceholder(site.email) ? (
-              <a
-                href={`mailto:${site.email}?subject=Logobeas%20project%20enquiry`}
-                className="button button-light contact-email-button"
-              >
-                Email the studio
-                <ArrowRight className="button-icon" />
-              </a>
-            ) : (
-              <Link href="/#packages" className="button button-light contact-email-button">
-                Browse the packages
-                <ArrowRight className="button-icon" />
-              </Link>
-            )}
+            {/* Removed all contact details section when placeholders exist */}
+            
+            <Link href="/#packages" className="button button-light contact-email-button">
+              Browse the packages
+              <ArrowRight className="button-icon" />
+            </Link>
           </Reveal>
 
           <Reveal delay={100} className="contact-panel">

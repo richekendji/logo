@@ -59,26 +59,6 @@ export function Footer() {
             <li>
               <Link href="/contact">Contact</Link>
             </li>
-            <li>
-              {isPlaceholder(site.email) ? (
-                <span className="placeholder-text" title="Replace with your contact email">
-                  {site.email}
-                </span>
-              ) : (
-                <a href={`mailto:${site.email}`}>{site.email}</a>
-              )}
-            </li>
-            <li>
-              {isPlaceholder(site.instagram) ? (
-                <span className="placeholder-text" title="Replace with your Instagram URL">
-                  {site.instagram}
-                </span>
-              ) : (
-                <a href={site.instagram} target="_blank" rel="noreferrer noopener">
-                  Instagram <ArrowUpRight className="inline-icon" />
-                </a>
-              )}
-            </li>
           </ul>
         </div>
       </div>

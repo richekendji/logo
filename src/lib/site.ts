@@ -6,17 +6,17 @@ export const site = {
   title: "Logobeas — Logo Design & Brand Identity Studio",
   description:
     "Logobeas is a creative studio crafting distinctive, professional logo designs and brand identities for businesses that want to stand out.",
-  email: "[INSERT CONTACT EMAIL]",
-  phone: "[INSERT PHONE NUMBER]",
-  hours: "[INSERT BUSINESS HOURS]",
-  responseTime: "[INSERT RESPONSE TIME]",
-  instagram: "[INSERT INSTAGRAM URL]",
-  linkedin: "[INSERT LINKEDIN URL]",
-  legalName: "[INSERT REGISTERED BUSINESS NAME]",
-  address: "[INSERT BUSINESS ADDRESS]",
-  registration: "[INSERT COMPANY REGISTRATION / VAT NUMBER]",
-  jurisdiction: "[INSERT GOVERNING LAW / JURISDICTION]",
-  effectiveDate: "[INSERT EFFECTIVE DATE]",
+  email: "[INSERT CONTACT EMAIL]", // Will be replaced or removed
+  phone: "[INSERT PHONE NUMBER]", // Will be replaced or removed
+  hours: "[INSERT BUSINESS HOURS]", // Will be replaced or removed
+  responseTime: "[INSERT RESPONSE TIME]", // Will be replaced or removed
+  instagram: "[INSERT INSTAGRAM URL]", // Will be replaced or removed
+  linkedin: "[INSERT LINKEDIN URL]", // Will be replaced or removed
+  legalName: "[INSERT REGISTERED BUSINESS NAME]", // Will be replaced or removed
+  address: "[INSERT BUSINESS ADDRESS]", // Will be replaced or removed
+  registration: "[INSERT COMPANY REGISTRATION / VAT NUMBER]", // Will be replaced or removed
+  jurisdiction: "[INSERT GOVERNING LAW / JURISDICTION]", // Will be replaced or removed
+  effectiveDate: "[INSERT EFFECTIVE DATE]", // Will be replaced or removed
 } as const;
 
 export type PricingPackage = {

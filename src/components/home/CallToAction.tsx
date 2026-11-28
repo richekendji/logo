@@ -26,6 +26,7 @@ export function CallToAction() {
                 Tell us about your brand and we&apos;ll help you choose the right package —
                 then get straight to work.
               </p>
+              
               <div className="cta-actions">
                 <Link href="/#packages" className="button button-light">
                   Explore packages
